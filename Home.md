@@ -1,6 +1,6 @@
 # Mocha Jump Introduction
 
-# Problems we are trying to solve
+## Problems we are trying to solve
 
 1. There is no dedicated online platform for US indie comic/manga artists.
 2. It is hard for independent creators to garner viewership in existing platforms as they primarily focus and highlight non-US originating contents with which they have signed contracts.
@@ -10,12 +10,12 @@ On the side,
 
 1. Revenue stream, in some platforms, is not accessible to all artists. This makes artists sustaining their passion very hard. 
 
-# Why
+## Why
 
 1. US artists deserve an outlet where they are spotlighted and focused. 
 2. Audience can uncover next cultural landmark.
 
-# How? Mocha Jump Roadmap
+## How? Mocha Jump Roadmap
 
 1. Bounty System - Creators can post a bounty of ratings and feedbacks so they can improve their work. For readers, this is a chance to earn while consuming, potentially finding their new favorite comic series.
     1. We are addressing problem 2 first and foremost. This is so that we can first create a community of not only passionate creators but also readers who are invested in building and growing Mocha Jump independent comic community. This is the **absolutely crucial** in that we build the right community in the beginning so that Mocha Jump can be a home to many independent contents in the long run.
