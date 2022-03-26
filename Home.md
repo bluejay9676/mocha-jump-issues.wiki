@@ -21,6 +21,6 @@ On the side,
     1. We are addressing problem 2 first and foremost. This is so that we can first create a community of not only passionate creators but also readers who are invested in building and growing Mocha Jump independent comic community. This is the **absolutely crucial** in that we build the right community in the beginning so that Mocha Jump can be a home to many independent contents in the long run.
 2. Publish on Mocha Jump
     1. We will offer options for creators to publish on Mocha Jump - able to make money right off the bat through `read ahead` and possibly `ad revenue` (still deciding on whether we will host ads or not) while most of the profit going to creators. Since we want creators to focus on their artistic fulfillment they can release episodes at their own cycle (i.e. weekly, biweekly, monthly, your call).
-    2. Along with the release of `read ahead` feature. We will offer readers to earn off of providing feedbacks to read non-free contents (at creator's will basis)
+    2. Along with the release of `read ahead` feature. We will offer readers to earn off of providing feedbacks to read non-free contents (at creator's will basis) of artists who posted bounties before.
 3. Personalized recommendation
     1. Readers deserve the best experience as well as the creators. We want the readers to be served what they want without them having to look.
