@@ -15,6 +15,16 @@ On the side,
 1. Non-Korean/Japanese independent artists deserve a dedicated platform where they are spotlighted and focused. 
 2. Audience can uncover next cultural landmark.
 
+### Why In-Depth
+
+Within Mocha Jump, we’ve adopted the term `culture` to define the work we are doing. `culture` within Mocha Jump refers to a `collection of shared experiences that impacts many lives` . 
+
+A great example of a positive `culture` is  happy moments your childhood. For me and a lot of my friends, a lot of these moments occurred in the **worlds of game, novel, and comics** created by talented creators. 
+
+When we look back at those times, we associate many of our pleasant emotions with those memories. Then those collection of experiences become our safe place, a home. We can always travel back to our home anytime to find peace and joy. Having peaceful and joyous minds help us propagate the same energy to others.
+
+Mocha Jump’s work is to garner this positive `culture` for as many people as possible. If we do things right, creators can build great experiences for more and more people. If we do things right, more people can acquire life-long happy memories. If we do things right, society will have brighter energy spread out by our creators and readers.
+
 ## How? Mocha Jump Roadmap
 
 1. Publish on Mocha Jump
