@@ -3,7 +3,7 @@
 ## Problems we are trying to solve
 
 1. There is no dedicated online platform for non-Japanese/Korean indie comic/webtoon/manga artists.
-2. It is hard for independent creators to garner viewership in existing platforms as they primarily focus and highlight contents of creators with which they have signed contracts.
+2. It is hard for independent creators to garner viewership in existing platforms as they primarily focus and highlight contents of creators with which they have signed contracts (usually translated over).
 3. US based readers hard to find stuff they click with because of problem 1 and 2 but also there is no personalized recommendation offered in existing platforms.
 
 On the side,
