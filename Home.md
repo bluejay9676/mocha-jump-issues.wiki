@@ -1,1 +1,1 @@
-Please visit mochajump.com/app/info for what Mocha Jump is working towards
+Please visit https://www.mochajump.com/app/info for what Mocha Jump is working towards
