@@ -1,1 +1,1 @@
-Oops... We're on it
+Please visit mochajump.com/app/info for what Mocha Jump is working towards
